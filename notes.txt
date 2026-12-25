@@ -1,0 +1,39 @@
+
+tech news
+complex project review
+
+
+ai enginerr applied ai engineer
+project architecture
+streamlit
+fastapi
+rag,mcp
+langgraph ai orchestration
+virtual envirnomnt
+uvicorn runs our backend server
+libraries are dependencies and packages we import after activating the virtual environment
+app ke ander apis hote hai. bahut sare apps ho sakte hai ek hi backend me
+downloaded postgre sql and added it ot the path.created database and use this database and connect to our backend.create table
+
+
+
+backend banae fastapi se
+db connect kiye backend se
+questions store karae db me
+ai connect kiye bk se
+rag connect kr bk se.chunking hoga fir embedding hoga semantic search k lie.cosine distance se concept hai yeh.rag ko gemini se bhi connect krna hoga.api banao iska lie.abhi ye independently kaam kar rha tha.
+nwo upload ur own file
+why directly not use gemini chatbot. so this is like a private chatbot?internally using the same model.not even ui  is there.
+-m,-u
+we added csv analysis too
+
+langraph adds workflow routing. making it intelligent.earlier for reading csv and reading document, they were two different apis.the one which u had to use u used the specific api directly but with langgraph its a manager u just aska  question dont need to work with specific apis but the one app as a whole.langgraph will see whats should be the workflow
+
+for all services we see first we write its file and run it independently in cmd.later we include its api endpoint in main.py and run it through localhost the same functionality.
+best
+
+three works in this project
+see basic overview what it does what are different concepts in layman terms, understand teh architecture
+go deep in technical terms of teh theory and words and why not to use their competitors
+code explain
+

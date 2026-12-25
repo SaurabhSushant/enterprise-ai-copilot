@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+psycopg[binary]
+google-genai
+pypdf
+python-multipart
+pandas
+langgraph
+streamlit
+requests
