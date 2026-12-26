@@ -178,22 +178,22 @@ def analyze_csv_api(request: CSVQuestion):
 def copilot(request: ChatRequest):
     try:
         result = graph.invoke({
-
-            
             "question": request.question,
             "task": "",
             "answer": ""
         })
+
         with get_connection() as conn:
-         with conn.cursor() as cursor:
-          cursor.execute(
-            "INSERT INTO chat_messages (role, content) VALUES (%s, %s)",
-            ("user", request.question)
-        )
-        cursor.execute(
-            "INSERT INTO chat_messages (role, content) VALUES (%s, %s)",
-            ("assistant", result["answer"])
-        )
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "INSERT INTO chat_messages (role, content) VALUES (%s, %s)",
+                    ("user", request.question)
+                )
+
+                cursor.execute(
+                    "INSERT INTO chat_messages (role, content) VALUES (%s, %s)",
+                    ("assistant", result["answer"])
+                )
 
         return {
             "success": True,
@@ -204,7 +204,6 @@ def copilot(request: ChatRequest):
 
     except Exception as e:
         print("COPILOT ERROR:", repr(e))
-
         raise HTTPException(
             status_code=500,
             detail="Something went wrong. Please try again."
